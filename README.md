@@ -48,6 +48,18 @@ The license will be added once the project license is finalized.
 
 ---
 
+## How To Install It?
+
+Frist Go To Repository files and download zip for this
+
+Get a host and extract hes zip on the htdocs
+
+Install uxpPanel from spigotmc and on sv start drop uxppanel_{version_plugin}.jar on the /plugins folder
+
+And Panel has been installed! 
+
+---
+
 <p align="center">
   <strong>upxPanel</strong><br>
   Made for Minecraft server administrators.
